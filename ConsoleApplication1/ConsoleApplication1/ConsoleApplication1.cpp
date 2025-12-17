@@ -14,6 +14,11 @@ void main()
     printf("Сергеевна\n");
     printf("Ксения\n");
     printf("Маслова\n");
+    printf("Гpyппа: ИСЭбд-11-2025\n");
+    printf("\n");
+    printf("Сергеевна\n");
+    printf("Ксения\n");
+    printf("Маслова\n");
     printf("\n");
     printf("\n");
     printf("Маслова\n");
